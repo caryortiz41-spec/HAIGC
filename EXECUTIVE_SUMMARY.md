@@ -1,8 +1,8 @@
-# ICAIGHE: Executive summary
-Cary Lewis Ortiz | December 17, 2026 | Founding discussion draft
+# HAIGC: Executive summary
+Cary Lewis Ortiz | December 17, 2026 | Version 1.1 — Founding discussion draft
 
 ### The proposal
-Establish the International Council for AI Governance and Human Ethics (ICAIGHE), a permanent, independent international initiative to ensure AI serves humanity. Every nation should have a voice, alongside diverse faiths and secular ethics, technical professionals, civil society and people affected by AI. The Council would complement, not duplicate, existing international efforts.
+Establish the Humanity AI Governance Council (HAIGC), a permanent, independent international initiative to ensure AI serves humanity. Every nation should have a voice, alongside diverse faiths and secular ethics, technical professionals, civil society and people affected by AI. The Council would complement, not duplicate, existing international efforts.
 
 ### How it would work
 - General Assembly of Nations: equal national standing, regular dialogue and policy recommendations.

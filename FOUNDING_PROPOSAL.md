@@ -1,12 +1,12 @@
-# International Council for AI Governance and Human Ethics
+# Humanity AI Governance Council
 ## Founding proposal
 Cary Lewis Ortiz | United States of America | December 17, 2026
-Version 1.0 — Founding discussion draft
+Version 1.1 — Renamed from ICAIGHE; founding discussion draft
 
 ### 1. Executive summary
 Artificial intelligence has the potential to transform healthcare, education, employment, science, national security and economic opportunity. Its rapid development also raises ethical, economic, societal and potentially catastrophic risks. The future of humanity should not be determined exclusively by the corporations developing AI, governments regulating it or investors financing it.
 
-I propose the International Council for AI Governance and Human Ethics (ICAIGHE), a permanent, independent and multinational initiative that brings every nation into regular dialogue alongside religious and secular ethical perspectives, technical experts, civil society and the people affected by AI. It would promote practical international cooperation, responsible innovation and meaningful human oversight.
+I propose the Humanity AI Governance Council (HAIGC), a permanent, independent and multinational initiative that brings every nation into regular dialogue alongside religious and secular ethical perspectives, technical experts, civil society and the people affected by AI. It would promote practical international cooperation, responsible innovation and meaningful human oversight.
 
 This is a proposal for discussion, not an established organization or claim of governmental authority. The founding vision is my own; the institutional mechanisms below are proposed starting points for consultation and revision.
 
@@ -95,6 +95,6 @@ I invite governments, technology companies, religious leaders, scientists, engin
 We have an opportunity to establish principles and institutions before the pace of technological progress exceeds our ability to respond. That responsibility belongs to all of us.
 
 Cary Lewis Ortiz
-Originator and founding proponent, ICAIGHE (proposed initiative)
+Originator and founding proponent, HAIGC (proposed initiative)
 United States of America
 December 17, 2026
