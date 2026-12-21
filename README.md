@@ -1,5 +1,7 @@
 # Humanity AI Governance Council (HAIGC)
 
+**[Visit the official HAIGC website](https://caryortiz41-spec.github.io/HAIGC/)** — current founding discussion draft (v1.2).
+
 **Founding proponent:** Cary Lewis Ortiz, United States of America  
 **Founding discussion draft:** December 17, 2026, version 1.1
 
