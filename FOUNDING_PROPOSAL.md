@@ -1,7 +1,7 @@
 # Humanity AI Governance Council
 ## Founding proposal
-Cary Lewis Ortiz | United States of America | December 17, 2026
-Version 1.1 — Renamed from ICAIGHE; founding discussion draft
+Cary Ortiz | United States of America | December 17, 2026
+Version 1.2 — Founding discussion draft
 
 ### 1. Executive summary
 Artificial intelligence has the potential to transform healthcare, education, employment, science, national security and economic opportunity. Its rapid development also raises ethical, economic, societal and potentially catastrophic risks. The future of humanity should not be determined exclusively by the corporations developing AI, governments regulating it or investors financing it.
@@ -83,7 +83,7 @@ Seek cooperation rather than duplication. Prospective collaborators include the 
 **Years 2–3 — International recognition.** Expand participation, pursue recognition through governments and institutions, explore lawful funding mechanisms and international agreements, and establish recurring summits. Timelines are indicative; no commitments have been secured.
 
 ### 15. Statement from the proponent
-My name is Cary Lewis Ortiz. I am an American technology professional with 26 years of IT experience across government, healthcare, manufacturing, infrastructure, regulatory compliance and business operations, including more than 15 years of leadership. I am an independent thinker, AI enthusiast, author of *Novarum: The Creation of Destruction*, and a Catholic who believes technological progress must be grounded in dignity, compassion, justice and responsibility.
+My name is Cary Ortiz. I am an American technology professional with 26 years of IT experience across government, healthcare, manufacturing, infrastructure, regulatory compliance and business operations, including more than 15 years of leadership. I am an independent thinker, AI enthusiast, and a Catholic who believes technological progress must be grounded in dignity, compassion, justice and responsibility.
 
 In 2024, I wrote about AI creating its own language and the consequences of humanity losing control of its creation. My faith informs my personal values without diminishing the rights or perspectives of people of other faiths or no faith. Practical experience and moral reflection deserve a voice alongside political, corporate and academic expertise.
 
@@ -94,7 +94,7 @@ I invite governments, technology companies, religious leaders, scientists, engin
 
 We have an opportunity to establish principles and institutions before the pace of technological progress exceeds our ability to respond. That responsibility belongs to all of us.
 
-Cary Lewis Ortiz
+Cary Ortiz
 Originator and founding proponent, HAIGC (proposed initiative)
 United States of America
 December 17, 2026

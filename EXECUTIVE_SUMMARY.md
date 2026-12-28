@@ -1,5 +1,5 @@
 # HAIGC: Executive summary
-Cary Lewis Ortiz | December 17, 2026 | Version 1.1 — Founding discussion draft
+Cary Ortiz | December 17, 2026 | Version 1.2 — Founding discussion draft
 
 ### The proposal
 Establish the Humanity AI Governance Council (HAIGC), a permanent, independent international initiative to ensure AI serves humanity. Every nation should have a voice, alongside diverse faiths and secular ethics, technical professionals, civil society and people affected by AI. The Council would complement, not duplicate, existing international efforts.
