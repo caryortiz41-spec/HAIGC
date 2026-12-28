@@ -1,7 +1,28 @@
 {
-  "updated": "2026-12-28",
-  "mode": "editorial starter",
+  "updated": "2026-12-28T05:40:17.317508+00:00",
+  "mode": "RSS refresh",
   "items": [
+    {
+      "title": "What to Expect From AI and Cybersecurity in 2027",
+      "source": "Tech Policy Press",
+      "date": "2026-12-27",
+      "category": "Research & technology",
+      "url": "https://techpolicy.press/what-to-expect-from-ai-and-cybersecurity-in-2027"
+    },
+    {
+      "title": "Seven Lessons From 2026 on AI Deception and Detection",
+      "source": "Tech Policy Press",
+      "date": "2026-12-23",
+      "category": "Research & technology",
+      "url": "https://techpolicy.press/seven-lessons-from-2026-on-ai-deception-and-detection"
+    },
+    {
+      "title": "The 2026 Transformer gift guide",
+      "source": "Transformer",
+      "date": "2026-12-23",
+      "category": "Research & technology",
+      "url": "https://www.transformernews.ai/p/the-2026-transformer-ai-policy-gift-guide"
+    },
     {
       "title": "Four Priorities for a People-First AI Agenda",
       "source": "Tech Policy Press",
@@ -13,8 +34,57 @@
       "title": "How do we pace the AI frontier?",
       "source": "Transformer",
       "date": "2026-12-22",
-      "category": "Safety",
+      "category": "Research & technology",
       "url": "https://www.transformernews.ai/p/how-do-we-pace-the-ai-frontier-pacing-rsi-pause-compute-limits-safety"
+    },
+    {
+      "title": "Four Priorities for a People-First AI Agenda",
+      "source": "Tech Policy Press",
+      "date": "2026-12-22",
+      "category": "Research & technology",
+      "url": "https://techpolicy.press/four-priorities-for-a-peoplefirst-ai-agenda"
+    },
+    {
+      "title": "What You Tell a Chatbot in a Crisis Should Not Be for Sale",
+      "source": "Tech Policy Press",
+      "date": "2026-12-22",
+      "category": "Research & technology",
+      "url": "https://techpolicy.press/what-you-tell-a-chatbot-in-a-crisis-should-not-be-for-sale"
+    },
+    {
+      "title": "The Manchester Compact on AI Should Give Communities Power, Not Just Protection",
+      "source": "Tech Policy Press",
+      "date": "2026-12-21",
+      "category": "Research & technology",
+      "url": "https://techpolicy.press/the-manchester-compact-on-ai-should-give-communities-power-not-just-protection"
+    },
+    {
+      "title": "Transformer is hiring",
+      "source": "Transformer",
+      "date": "2026-12-21",
+      "category": "Research & technology",
+      "url": "https://www.transformernews.ai/p/transformer-hiring-staff-writer-dc-london-uk"
+    },
+    {
+      "title": "Hiring: Junior Staff Writer, UK",
+      "source": "Transformer",
+      "date": "2026-12-21",
+      "category": "Research & technology",
+      "url": "https://www.transformernews.ai/p/junior-staff-writer-london-uk-hiring-job-ad-journalist"
+    },
+    {
+      "title": "Hiring: Staff Writer, Washington, DC",
+      "source": "Transformer",
+      "date": "2026-12-21",
+      "category": "Research & technology",
+      "url": "https://www.transformernews.ai/p/staff-writer-washington-dc-hiring-job-ad"
+    },
+    {
+      "title": "Four States Sue to Halt 'High-Risk AI'",
+      "source": "Tech Policy Press",
+      "date": "2026-12-20",
+      "category": "Safety",
+      "url": "https://techpolicy.press/four-states-sue-to-halt-high-risk-ai"
     },
     {
       "title": "Putting AI ethics to work in London and Ljubljana",
@@ -31,11 +101,88 @@
       "url": "https://www.unesco.org/en/articles/can-governments-trust-ai-they-adopt"
     },
     {
-      "title": "The Frontier Model Forum Is Writing AI's Safety Rules. Who Checks Its Work?",
+      "title": "Frontier AI Needs Independent Scrutiny from Both Inside and Out",
       "source": "Tech Policy Press",
-      "date": "2026-12-10",
-      "category": "Safety",
-      "url": "https://www.techpolicy.press/the-frontier-model-forum-is-writing-ais-safety-rules-who-checks-its-work/"
+      "date": "2026-12-18",
+      "category": "Research & technology",
+      "url": "https://techpolicy.press/frontier-ai-needs-independent-scrutiny-from-both-inside-and-out"
+    },
+    {
+      "title": "Local Data Could Help the Global South Capture AI's Downstream Value",
+      "source": "Tech Policy Press",
+      "date": "2026-12-18",
+      "category": "Research & technology",
+      "url": "https://techpolicy.press/local-data-corpora-could-help-the-global-south-capture-ais-downstream-value"
+    },
+    {
+      "title": "Can the EU’s New AI Marking Rules Deliver Reliable Detection of AI Content?",
+      "source": "Tech Policy Press",
+      "date": "2026-12-18",
+      "category": "Research & technology",
+      "url": "https://techpolicy.press/can-the-eus-new-ai-marking-rules-deliver-reliable-detection-of-ai-content"
+    },
+    {
+      "title": "Anthropic is starting to look like the bad guy",
+      "source": "Transformer",
+      "date": "2026-12-18",
+      "category": "Research & technology",
+      "url": "https://www.transformernews.ai/p/anthropic-is-starting-to-look-like-clark-rsi-amodei-ai-risk"
+    },
+    {
+      "title": "South Korea Tests Whether AI Access Belongs in the Social Contract",
+      "source": "Tech Policy Press",
+      "date": "2026-12-17",
+      "category": "Research & technology",
+      "url": "https://techpolicy.press/south-korea-tests-whether-ai-access-belongs-in-the-social-contract"
+    },
+    {
+      "title": "AI’s best case scenario is wildly unpopular",
+      "source": "Transformer",
+      "date": "2026-12-17",
+      "category": "Research & technology",
+      "url": "https://www.transformernews.ai/p/ais-best-case-scenario-is-unpopular-utopia-dystopia-democracy"
+    },
+    {
+      "title": "Poll: Voters want the next president to back an AI slowdown",
+      "source": "Transformer",
+      "date": "2026-12-17",
+      "category": "Research & technology",
+      "url": "https://www.transformernews.ai/p/poll-voters-want-the-next-president"
+    },
+    {
+      "title": "EU Faces Quantum Cryptography Wake-Up Call After US AI Disclosures",
+      "source": "Tech Policy Press",
+      "date": "2026-12-16",
+      "category": "Research & technology",
+      "url": "https://techpolicy.press/eu-faces-quantum-cryptography-wakeup-call-after-us-ai-disclosures"
+    },
+    {
+      "title": "‘Unverifiable’ tasks won’t stop AI progress",
+      "source": "Transformer",
+      "date": "2026-12-15",
+      "category": "Research & technology",
+      "url": "https://www.transformernews.ai/p/unverifiable-tasks-wont-stop-ai-progress-superintelligence-agi-rsi"
+    },
+    {
+      "title": "California’s new AI bills have federal implications",
+      "source": "Transformer",
+      "date": "2026-12-11",
+      "category": "Research & technology",
+      "url": "https://www.transformernews.ai/p/california-state-ai-bills-have-federal-sb-27-antrhopic-risk-update-lutnick-bessent-bonta"
+    },
+    {
+      "title": "Congress is on the verge of enabling AI mass surveillance",
+      "source": "Transformer",
+      "date": "2026-12-09",
+      "category": "Ethics & rights",
+      "url": "https://www.transformernews.ai/p/congress-is-on-the-verge-of-enabling-fisa-702"
+    },
+    {
+      "title": "How to govern self-improving AI",
+      "source": "Transformer",
+      "date": "2026-12-07",
+      "category": "Research & technology",
+      "url": "https://www.transformernews.ai/p/how-to-govern-self-improving-ai"
     },
     {
       "title": "How can policymakers manage AI risks under uncertainty?",
@@ -44,5 +191,7 @@
       "category": "Safety",
       "url": "https://oecd.ai/en/wonk/how-can-policymakers-manage-ai-risks-under-uncertainty"
     }
-  ]
+  ],
+  "sources_ok": 2,
+  "sources_total": 3
 }
