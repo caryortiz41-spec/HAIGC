@@ -18,8 +18,8 @@ AI = re.compile(r"\b(ai|artificial intelligence|machine learning|algorithmic|fro
 TAGS = [
     ("Employment", r"\b(jobs?|employment|workforce|labou?r|workers?|displacement|retraining)\b"),
     ("Ethics & rights", r"\b(ethics?|rights|privacy|bias|discrimination|surveillance|fairness|deepfake)\b"),
-    ("Safety", r"\b(safety|risks?|alignment|security|audits?|evaluation|guardrails|oversight)\b"),
-    ("Governance", r"\b(governance|regulation|policy|legislation|government|law|regulatory|treaty)\b"),
+    ("Safety", r"\b(safety|risks?|alignment|security|cybersecurity|deception|audits?|evaluation|guardrails|oversight|frontier)\b"),
+    ("Governance", r"\b(governance|regulation|policy|agenda|legislation|government|law|regulatory|treaty)\b"),
 ]
 def tag(text):
     return next((name for name, pattern in TAGS if re.search(pattern,text,re.I)), "Research & technology")
@@ -49,7 +49,7 @@ def read_feed(source,url,all_ai):
         if not link:
             link = next((c.get("href","") for c in el if c.tag.split("}")[-1]=="link" and c.get("rel","alternate")=="alternate"),"")
         link = urllib.parse.urljoin(url,link)
-        if not title or urllib.parse.urlparse(link).scheme != "https":
+        if not title or re.search(r"\bgift guide\b|\bis hiring\b",title,re.I) or urllib.parse.urlparse(link).scheme != "https":
             continue
         description = field(el,"description","summary")
         if not all_ai and not AI.search(title+" "+description):
