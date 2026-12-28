@@ -24,7 +24,7 @@
   async function get(url){const r=await fetch(url,{cache:"no-store"});if(!r.ok)throw new Error("Feed unavailable");return r.json();}
   async function load(){
     const paths=["https://raw.githubusercontent.com/caryortiz41-spec/HAIGC/main/docs/news.json?t="+Math.floor(Date.now()/900000),"news.json"];
-    for(const path of paths){try{const d=await get(path);if(!Array.isArray(d.items))continue;items=d.items.filter(valid);if(!items.length)continue;status.textContent=(d.mode==="RSS refresh"?"Feed refreshed":"Editorial starter")+" · "+formatDate(d.updated)+(d.mode==="RSS refresh"&&d.sources_ok<d.sources_total?" · Some sources unavailable":"");render();return;}catch{}}
+    for(const path of paths){try{const d=await get(path);if(!Array.isArray(d.items))continue;const unique=new Map();for(const row of d.items.filter(valid)){if(/\bgift guide\b|\bis hiring\b/i.test(row.title))continue;const url=new URL(row.url);const key=url.hostname.replace(/^www\./,"")+url.pathname.replace(/\/+$/,"");const prior=unique.get(key);if(!prior||prior.category==="Research & technology"&&row.category!=="Research & technology")unique.set(key,row);}items=[...unique.values()];if(!items.length)continue;status.textContent=(d.mode==="RSS refresh"?"Feed refreshed":"Editorial starter")+" · "+formatDate(d.updated)+(d.mode==="RSS refresh"&&d.sources_ok<d.sources_total?" · Some sources unavailable":"");render();return;}catch{}}
     status.textContent="Headlines are temporarily unavailable. You can still visit the sources below.";
     render();
   }
