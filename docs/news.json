@@ -1,0 +1,48 @@
+{
+  "updated": "2026-12-28",
+  "mode": "editorial starter",
+  "items": [
+    {
+      "title": "Four Priorities for a People-First AI Agenda",
+      "source": "Tech Policy Press",
+      "date": "2026-12-22",
+      "category": "Governance",
+      "url": "https://www.techpolicy.press/four-priorities-for-a-peoplefirst-ai-agenda/"
+    },
+    {
+      "title": "How do we pace the AI frontier?",
+      "source": "Transformer",
+      "date": "2026-12-22",
+      "category": "Safety",
+      "url": "https://www.transformernews.ai/p/how-do-we-pace-the-ai-frontier-pacing-rsi-pause-compute-limits-safety"
+    },
+    {
+      "title": "Putting AI ethics to work in London and Ljubljana",
+      "source": "UNESCO",
+      "date": "2026-12-19",
+      "category": "Ethics & rights",
+      "url": "https://www.unesco.org/en/articles/principles-practice-putting-ai-ethics-work-london-and-ljubljana"
+    },
+    {
+      "title": "Can governments trust the AI they adopt?",
+      "source": "UNESCO",
+      "date": "2026-12-18",
+      "category": "Governance",
+      "url": "https://www.unesco.org/en/articles/can-governments-trust-ai-they-adopt"
+    },
+    {
+      "title": "The Frontier Model Forum Is Writing AI's Safety Rules. Who Checks Its Work?",
+      "source": "Tech Policy Press",
+      "date": "2026-12-10",
+      "category": "Safety",
+      "url": "https://www.techpolicy.press/the-frontier-model-forum-is-writing-ais-safety-rules-who-checks-its-work/"
+    },
+    {
+      "title": "How can policymakers manage AI risks under uncertainty?",
+      "source": "OECD.AI",
+      "date": "2026-12-04",
+      "category": "Safety",
+      "url": "https://oecd.ai/en/wonk/how-can-policymakers-manage-ai-risks-under-uncertainty"
+    }
+  ]
+}
