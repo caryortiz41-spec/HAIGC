@@ -1,0 +1,31 @@
+name: Refresh Global AI Watch
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */6 * * *'
+  push:
+    paths:
+      - 'scripts/update_ai_watch.py'
+      - '.github/workflows/update-ai-watch.yml'
+permissions:
+  contents: write
+concurrency:
+  group: haigc-news
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh headlines
+        run: python3 scripts/update_ai_watch.py
+      - name: Commit changes
+        run: |
+          git config user.name "haigc-news[bot]"
+          git config user.email "haigc-news[bot]@users.noreply.github.com"
+          git add docs/news.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Refresh Global AI Watch headlines"
+          git pull --rebase origin main
+          git push origin HEAD:main
