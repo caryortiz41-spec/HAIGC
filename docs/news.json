@@ -1,7 +1,91 @@
 {
-  "updated": "2026-12-29T02:01:12.964806+00:00",
+  "updated": "2026-12-29T15:17:30.197742+00:00",
   "mode": "RSS refresh",
   "items": [
+    {
+      "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+      "source": "arXiv (preprints)",
+      "date": "2026-12-29",
+      "category": "Research & technology",
+      "url": "https://arxiv.org/abs/2612.41482"
+    },
+    {
+      "title": "Penelope Chess: Two Paths to Victory",
+      "source": "arXiv (preprints)",
+      "date": "2026-12-29",
+      "category": "Research & technology",
+      "url": "https://arxiv.org/abs/2612.41516"
+    },
+    {
+      "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
+      "source": "arXiv (preprints)",
+      "date": "2026-12-29",
+      "category": "Research & technology",
+      "url": "https://arxiv.org/abs/2612.41536"
+    },
+    {
+      "title": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
+      "source": "arXiv (preprints)",
+      "date": "2026-12-29",
+      "category": "Research & technology",
+      "url": "https://arxiv.org/abs/2612.41541"
+    },
+    {
+      "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
+      "source": "arXiv (preprints)",
+      "date": "2026-12-29",
+      "category": "Research & technology",
+      "url": "https://arxiv.org/abs/2612.41563"
+    },
+    {
+      "title": "A Tractable Circuit Zoo",
+      "source": "arXiv (preprints)",
+      "date": "2026-12-29",
+      "category": "Research & technology",
+      "url": "https://arxiv.org/abs/2612.41599"
+    },
+    {
+      "title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
+      "source": "arXiv (preprints)",
+      "date": "2026-12-29",
+      "category": "Research & technology",
+      "url": "https://arxiv.org/abs/2612.41603"
+    },
+    {
+      "title": "Curriculum Learning for Combinatorial Optimizations over Graphs Using K-spin Ising Model",
+      "source": "arXiv (preprints)",
+      "date": "2026-12-29",
+      "category": "Research & technology",
+      "url": "https://arxiv.org/abs/2612.41617"
+    },
+    {
+      "title": "PhyloBandits: Contextual Bandits with Action-Dependent Support for Evidence-Adaptive Phylogenetic Inference",
+      "source": "arXiv (preprints)",
+      "date": "2026-12-29",
+      "category": "Research & technology",
+      "url": "https://arxiv.org/abs/2612.41627"
+    },
+    {
+      "title": "Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark",
+      "source": "arXiv (preprints)",
+      "date": "2026-12-29",
+      "category": "Research & technology",
+      "url": "https://arxiv.org/abs/2612.41642"
+    },
+    {
+      "title": "Energy-Based Models: A Tutorial from Hopfield Networks to Joint-Embedding Predictive Architectures",
+      "source": "arXiv (preprints)",
+      "date": "2026-12-29",
+      "category": "Research & technology",
+      "url": "https://arxiv.org/abs/2612.41656"
+    },
+    {
+      "title": "Advancing cross-sector early warning and climate resilience in Brazil with self-improving S2SHazardAgent",
+      "source": "arXiv (preprints)",
+      "date": "2026-12-29",
+      "category": "Research & technology",
+      "url": "https://arxiv.org/abs/2612.41673"
+    },
     {
       "title": "What to Expect From AI and Cybersecurity in 2027",
       "source": "Tech Policy Press",
@@ -192,6 +276,6 @@
       "url": "https://oecd.ai/en/wonk/how-can-policymakers-manage-ai-risks-under-uncertainty"
     }
   ],
-  "sources_ok": 2,
+  "sources_ok": 3,
   "sources_total": 3
 }
