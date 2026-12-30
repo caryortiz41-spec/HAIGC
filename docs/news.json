@@ -1,90 +1,90 @@
 {
-  "updated": "2026-12-29T23:49:04.533316+00:00",
+  "updated": "2026-12-30T06:56:02.051613+00:00",
   "mode": "RSS refresh",
   "items": [
     {
-      "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+      "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
       "source": "arXiv (preprints)",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "category": "Research & technology",
-      "url": "https://arxiv.org/abs/2612.41482"
+      "url": "https://arxiv.org/abs/2612.45468"
     },
     {
-      "title": "Penelope Chess: Two Paths to Victory",
+      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
       "source": "arXiv (preprints)",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "category": "Research & technology",
-      "url": "https://arxiv.org/abs/2612.41516"
+      "url": "https://arxiv.org/abs/2612.45484"
     },
     {
-      "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
+      "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
       "source": "arXiv (preprints)",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "category": "Research & technology",
-      "url": "https://arxiv.org/abs/2612.41536"
+      "url": "https://arxiv.org/abs/2612.45506"
     },
     {
-      "title": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
+      "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
       "source": "arXiv (preprints)",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "category": "Research & technology",
-      "url": "https://arxiv.org/abs/2612.41541"
+      "url": "https://arxiv.org/abs/2612.45519"
     },
     {
-      "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
+      "title": "An AI-Augmented Holistic Approach to Building Maintenance",
       "source": "arXiv (preprints)",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "category": "Research & technology",
-      "url": "https://arxiv.org/abs/2612.41563"
+      "url": "https://arxiv.org/abs/2612.45553"
     },
     {
-      "title": "A Tractable Circuit Zoo",
+      "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
       "source": "arXiv (preprints)",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "category": "Research & technology",
-      "url": "https://arxiv.org/abs/2612.41599"
+      "url": "https://arxiv.org/abs/2612.45556"
     },
     {
-      "title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
+      "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
       "source": "arXiv (preprints)",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "category": "Research & technology",
-      "url": "https://arxiv.org/abs/2612.41603"
+      "url": "https://arxiv.org/abs/2612.45560"
     },
     {
-      "title": "Curriculum Learning for Combinatorial Optimizations over Graphs Using K-spin Ising Model",
+      "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
       "source": "arXiv (preprints)",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "category": "Research & technology",
-      "url": "https://arxiv.org/abs/2612.41617"
+      "url": "https://arxiv.org/abs/2612.45601"
     },
     {
-      "title": "PhyloBandits: Contextual Bandits with Action-Dependent Support for Evidence-Adaptive Phylogenetic Inference",
+      "title": "Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay",
       "source": "arXiv (preprints)",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "category": "Research & technology",
-      "url": "https://arxiv.org/abs/2612.41627"
+      "url": "https://arxiv.org/abs/2612.45611"
     },
     {
-      "title": "Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark",
+      "title": "The Value of Adaptive Follow-Up in Learning from Selectively Verified Labels",
       "source": "arXiv (preprints)",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "category": "Research & technology",
-      "url": "https://arxiv.org/abs/2612.41642"
+      "url": "https://arxiv.org/abs/2612.45685"
     },
     {
-      "title": "Energy-Based Models: A Tutorial from Hopfield Networks to Joint-Embedding Predictive Architectures",
+      "title": "RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data",
       "source": "arXiv (preprints)",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "category": "Research & technology",
-      "url": "https://arxiv.org/abs/2612.41656"
+      "url": "https://arxiv.org/abs/2612.45692"
     },
     {
-      "title": "Advancing cross-sector early warning and climate resilience in Brazil with self-improving S2SHazardAgent",
+      "title": "Is AI for Humanity or Humanity for AI? A Multidimensional Framework for Assessing Human Benefits, Resource Costs, and Societal Risks",
       "source": "arXiv (preprints)",
-      "date": "2026-12-29",
-      "category": "Research & technology",
-      "url": "https://arxiv.org/abs/2612.41673"
+      "date": "2026-12-30",
+      "category": "Safety",
+      "url": "https://arxiv.org/abs/2612.45710"
     },
     {
       "title": "What to Expect From AI and Cybersecurity in 2027",
