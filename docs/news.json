@@ -1,90 +1,90 @@
 {
-  "updated": "2026-12-30T19:46:56.314957+00:00",
+  "updated": "2026-12-31T06:58:45.544701+00:00",
   "mode": "RSS refresh",
   "items": [
     {
-      "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+      "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
       "source": "arXiv (preprints)",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "category": "Research & technology",
-      "url": "https://arxiv.org/abs/2612.45468"
+      "url": "https://arxiv.org/abs/2612.47202"
     },
     {
-      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+      "title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
       "source": "arXiv (preprints)",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "category": "Research & technology",
-      "url": "https://arxiv.org/abs/2612.45484"
+      "url": "https://arxiv.org/abs/2612.47203"
     },
     {
-      "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+      "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
       "source": "arXiv (preprints)",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "category": "Research & technology",
-      "url": "https://arxiv.org/abs/2612.45506"
+      "url": "https://arxiv.org/abs/2612.47207"
     },
     {
-      "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+      "title": "Machine Studying",
       "source": "arXiv (preprints)",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "category": "Research & technology",
-      "url": "https://arxiv.org/abs/2612.45519"
+      "url": "https://arxiv.org/abs/2612.47254"
     },
     {
-      "title": "An AI-Augmented Holistic Approach to Building Maintenance",
+      "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
       "source": "arXiv (preprints)",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "category": "Research & technology",
-      "url": "https://arxiv.org/abs/2612.45553"
+      "url": "https://arxiv.org/abs/2612.47265"
     },
     {
-      "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
+      "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
       "source": "arXiv (preprints)",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "category": "Research & technology",
-      "url": "https://arxiv.org/abs/2612.45556"
+      "url": "https://arxiv.org/abs/2612.47277"
     },
     {
-      "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
+      "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
       "source": "arXiv (preprints)",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "category": "Research & technology",
-      "url": "https://arxiv.org/abs/2612.45560"
+      "url": "https://arxiv.org/abs/2612.47348"
     },
     {
-      "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
+      "title": "QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software",
       "source": "arXiv (preprints)",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "category": "Research & technology",
-      "url": "https://arxiv.org/abs/2612.45601"
+      "url": "https://arxiv.org/abs/2612.47351"
     },
     {
-      "title": "Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay",
+      "title": "Attention Residuals Work Better with Whole Transformer Blocks",
       "source": "arXiv (preprints)",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "category": "Research & technology",
-      "url": "https://arxiv.org/abs/2612.45611"
+      "url": "https://arxiv.org/abs/2612.47402"
     },
     {
-      "title": "The Value of Adaptive Follow-Up in Learning from Selectively Verified Labels",
+      "title": "Unveil: Detecting Disguised Refusal Removal in Language Models",
       "source": "arXiv (preprints)",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "category": "Research & technology",
-      "url": "https://arxiv.org/abs/2612.45685"
+      "url": "https://arxiv.org/abs/2612.47488"
     },
     {
-      "title": "RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data",
+      "title": "An engine that derives its own scientific questions",
       "source": "arXiv (preprints)",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "category": "Research & technology",
-      "url": "https://arxiv.org/abs/2612.45692"
+      "url": "https://arxiv.org/abs/2612.47516"
     },
     {
-      "title": "Is AI for Humanity or Humanity for AI? A Multidimensional Framework for Assessing Human Benefits, Resource Costs, and Societal Risks",
+      "title": "TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression",
       "source": "arXiv (preprints)",
-      "date": "2026-12-30",
-      "category": "Safety",
-      "url": "https://arxiv.org/abs/2612.45710"
+      "date": "2026-12-31",
+      "category": "Research & technology",
+      "url": "https://arxiv.org/abs/2612.47526"
     },
     {
       "title": "What to Expect From AI and Cybersecurity in 2027",
